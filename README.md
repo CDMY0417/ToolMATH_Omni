@@ -1,4 +1,4 @@
-# ToolMATH: 
+# ToolMATH: Process-Aware Evaluation of Selective Tool Use in Language Model Reasoning
 
 ToolMATH evaluates mathematical problem solving across controlled tool catalogs. Each
 trajectory is recorded as explicit ReAct Thought steps, optionally including tool execution and
