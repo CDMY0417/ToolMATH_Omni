@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "toolmath-omni"
+version = "0.1.0"
+description = "ToolMATH Omni ReAct, grading, Hybrid DAG, and metrics pipeline"
+requires-python = ">=3.10"
+dependencies = ["openai>=1.108", "huggingface_hub>=0.25", "numpy>=1.26", "sympy>=1.13"]
+
+[tool.setuptools.packages.find]
+include = ["toolmath_omni*"]

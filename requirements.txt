@@ -1,0 +1,4 @@
+openai>=1.108
+huggingface_hub>=0.25
+numpy>=1.26
+sympy>=1.13
