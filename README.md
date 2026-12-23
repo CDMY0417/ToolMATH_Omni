@@ -1,6 +1,6 @@
-# ToolMATH Omni
+# ToolMATH: 
 
-ToolMATH Omni evaluates mathematical problem solving across controlled tool catalogs. Each
+ToolMATH evaluates mathematical problem solving across controlled tool catalogs. Each
 trajectory is recorded as explicit ReAct Thought steps, optionally including tool execution and
 its Observation. The Python pipeline runs evaluation, judges final answers, creates a Hybrid DAG
 for each trajectory, and reports accuracy, tool utilization, and conditional abstention.
